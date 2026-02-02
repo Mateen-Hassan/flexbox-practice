@@ -1,0 +1,65 @@
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            background-color: grey;
+            height: 100vh;
+            width: 100vw;
+            gap: 20px;
+            padding: 20px; /* space around layout */
+        }
+
+        .item{
+            flex-grow: 1;
+            height: 150px;
+            width: 92px;
+            background-color: aqua;
+        }
+
+        .first{
+            width: 25vw;
+        }
+
+        .sec{
+            width: 70vw;
+        }
+
+        .five{
+            flex-grow: 2;
+        }
+
+        .six{
+            height: 40vh;
+            width: 95%;
+            background-color: transparent;
+            display: flex;
+            gap: 20px;
+        }
+
+        .box{
+            height: 100%;
+            flex-grow: 1;
+            background: aqua;
+        }
+
+        .gem1{
+            flex-grow: 2;
+        }
+
+        .gem2{
+            flex-grow: 4;
+        }
+    .heading{
+position: absolute;
+bottom: 15%;
+left: 14%;
+        }
+        h1{
+        font-size: 80px;
+            color:beige;
+        }
