@@ -8,10 +8,10 @@
             display: flex;
             flex-wrap: wrap;
             background-color: grey;
-            height: 100vh;
+            height: 100%;
             width: 100vw;
             gap: 20px;
-            padding: 20px; /* space around layout */
+            padding: 20px; 
         }
 
         .item{
@@ -62,4 +62,4 @@ left: 14%;
         h1{
         font-size: 80px;
             color:beige;
-        }
+        } 
